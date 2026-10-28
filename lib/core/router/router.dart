@@ -37,12 +37,12 @@ class AppRouter extends RootStackRouter {
   List<AutoRoute> get routes => [
     AutoRoute(page: SplashRoute.page),
     AutoRoute(page: SignUpRoute.page),
-    AutoRoute(page: FavouriteRoute.page),
     AutoRoute(page: SignupProcessRoute.page),
     AutoRoute(page: OtpRoute.page),
+    AutoRoute(page: FavouriteRoute.page),
     AutoRoute(page: OrdersRoute.page),
     AutoRoute(page: OnboardingRoute.page),
-    AutoRoute(page: ProfileRoute.page, initial: true),
+    AutoRoute(page: ProfileRoute.page),
     AutoRoute(page: HomeRoute.page),
     AutoRoute(page: ProductDetailsRoute.page),
     AutoRoute(page: GroceriesRoute.page),
@@ -56,7 +56,7 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: OrderLocationRoute.page),
     AutoRoute(page: PaymentMethodRoute.page),
     AutoRoute(page: LoginRoute.page),
-    AutoRoute(page: MainRoute.page),
+    AutoRoute(page: MainRoute.page, initial: true),
     AutoRoute(page: FiltersRoute.page),
     AutoRoute(page: NotifiactionRoute.page),
   ];

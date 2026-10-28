@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-
-import '../../../../../core/utils/extension/extension.dart';
+import 'package:food_ninja/core/utils/extension/extension.dart';
 
 class ListTileItems extends StatelessWidget {
   final FaIconData? icon;
@@ -10,9 +9,9 @@ class ListTileItems extends StatelessWidget {
   final String title;
   final Color? iconColor, titleColor, backgroungColor;
   final void Function()? onTap;
+
   const ListTileItems({
     super.key,
-
     required this.title,
     this.iconColor,
     this.titleColor,
@@ -20,34 +19,45 @@ class ListTileItems extends StatelessWidget {
     this.textAlign,
     this.backgroungColor,
     this.icon,
-     this.trailingIcon, required leadingIcon,
+    this.trailingIcon,
   });
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsetsDirectional.symmetric(
-        horizontal: context.height * 0.010,
-      ),
       margin: EdgeInsetsDirectional.only(bottom: context.height * 0.008),
       decoration: BoxDecoration(
-        color: backgroungColor,
+        color: backgroungColor ?? Theme.of(context).cardColor,
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: context.kChangeTheme.primaryColorLight),
       ),
-      child: ListTile(
-        onTap: onTap,
-        contentPadding: EdgeInsets.zero,
-        leading: FaIcon(icon, color: iconColor),
-        title: Text(
-          title,
-          textAlign: textAlign,
-          style: context.kTextTheme.titleMedium!.copyWith(
-            color: titleColor,
-            fontWeight: FontWeight.w600,
+      child: Material(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(16),
+        clipBehavior: Clip.antiAlias,
+        child: ListTile(
+          onTap: onTap,
+          contentPadding: EdgeInsetsDirectional.symmetric(
+            horizontal: context.height * 0.010,
           ),
+          splashColor: Theme.of(
+            context,
+          ).colorScheme.primary.withValues(alpha: 0.12),
+          leading: icon != null
+              ? FaIcon(icon, color: iconColor, size: 20)
+              : null,
+          title: Text(
+            title,
+            textAlign: textAlign,
+            style: context.kTextTheme.titleMedium!.copyWith(
+              color: titleColor,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+          trailing: trailingIcon != null
+              ? Icon(trailingIcon, color: iconColor, size: 20)
+              : null,
         ),
-        trailing: Icon(trailingIcon, color: iconColor, size: 20),
       ),
     );
   }

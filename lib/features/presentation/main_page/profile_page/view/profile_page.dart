@@ -75,7 +75,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.personaldetails,
-                leadingIcon: Icons.person,
+                icon: FontAwesomeIcons.user,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -84,7 +84,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.orders,
-                leadingIcon: FontAwesomeIcons.boxOpen,
+                icon: FontAwesomeIcons.boxOpen,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -93,7 +93,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.language,
-                leadingIcon: Icons.language,
+                icon: FontAwesomeIcons.globe,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -107,7 +107,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.theme,
-                leadingIcon: Icons.wb_sunny,
+                icon: FontAwesomeIcons.sun,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -121,7 +121,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.paymentmethods,
-                leadingIcon: Icons.payment,
+                icon: FontAwesomeIcons.creditCard,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -130,7 +130,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.notifications,
-                leadingIcon: Icons.notifications_none,
+                icon: FontAwesomeIcons.bell,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -139,7 +139,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
               ListTileItems(
                 backgroungColor: context.kChangeTheme.primaryColor,
                 title: context.kAppLocalizations.about,
-                leadingIcon: Icons.info_outline,
+                icon: FontAwesomeIcons.circleInfo,
                 trailingIcon: Icons.arrow_forward_ios_rounded,
                 iconColor: context.kChangeTheme.hintColor,
                 titleColor: context.kChangeTheme.hintColor,
@@ -167,7 +167,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
                   return ListTileItems(
                     backgroungColor: context.kChangeTheme.primaryColor,
                     title: context.kAppLocalizations.deleteanaccount,
-                    leadingIcon: Icons.delete,
+                    icon: FontAwesomeIcons.trash,
                     trailingIcon: Icons.arrow_forward_ios_rounded,
                     titleColor: AppColors.kRed,
                     iconColor: AppColors.kRed,
@@ -213,7 +213,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
                   title: context.kAppLocalizations.logout,
                   backgroungColor: context.kChangeTheme.primaryColorLight,
                   textAlign: TextAlign.center,
-                  leadingIcon: Icons.logout,
+                  icon: FontAwesomeIcons.rightFromBracket,
                   titleColor: AppColors.kSecondColor,
                   iconColor: AppColors.kSecondColor,
                   onTap: () => showDialog(
