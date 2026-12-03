@@ -17,27 +17,21 @@ Browse grocery products and beverages, explore product details, and navigate thr
 
 ---
 
-## Screens
+## 📱 Screenshots
 
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/2ee03878-5572-473e-b282-60be0b294fc8"
-    alt="Food Ninja application preview"
+    src="assets/images/food-ninja-showcase.png"
+    alt="Food Ninja App Showcase"
     width="100%"
   />
 </p>
 
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/5468d74b-b86a-4b47-8d2c-7351f38181d2"
-    alt="Food Ninja application screens"
-    width="100%"
-  />
+  <sub>Food Ninja — Deliver your favorite food.</sub>
 </p>
 
-<p align="center"><sub>Food Ninja application previews</sub></p>
-
-## Features
+## ✨ Features
 
 | Module | What it does |
 | --- | --- |
@@ -60,7 +54,7 @@ Browse grocery products and beverages, explore product details, and navigate thr
 
 **Note:** Product browsing currently uses local model data. Cart, payment, chat, and other screens should not be considered fully integrated backend services.
 
-## Tech stack
+## 🛠️ Tech Stack
 
 | Area | Packages / Technologies |
 | --- | --- |
@@ -78,7 +72,7 @@ Browse grocery products and beverages, explore product details, and navigate thr
 | Icons | `font_awesome_flutter` |
 | Typography | Gilroy |
 
-## Architecture
+## 🏗️ Architecture
 
 Feature-oriented project structure with separate data, presentation, and shared core components.
 
@@ -130,7 +124,7 @@ The project separates its main responsibilities:
 - **Core:** Shared components, routing, constants, extensions, and themes.
 - **App:** Application setup, initialization, and environment configuration.
 
-## State Management & Local Preferences
+## 🔄 State Management & Local Preferences
 
 Food Ninja uses **Riverpod** for application state and provider management.
 
@@ -140,7 +134,7 @@ Food Ninja uses **Riverpod** for application state and provider management.
 - Saving the selected language.
 - Providing local preferences during application initialization.
 
-## Networking & API
+## 🌐 Networking & API
 
 The project uses **Dio** for HTTP requests.
 
@@ -157,14 +151,14 @@ The API base URL is configured in `lib/app/env.dart`.
 
 **Important:** The current configured URL points to `invesier.com/api/v1`. Verify that this is the intended backend before running API-dependent features.
 
-## Localization & Themes
+## 🌍 Localization & Themes
 
 - Arabic and English localization using ARB translation files.
 - Light and dark theme support.
 - Persisted language and theme preferences.
 - Custom Gilroy typography.
 
-## Getting started
+## 🚀 Getting Started
 
 **Requirements:**
 
@@ -181,7 +175,7 @@ flutter pub get
 flutter run
 ```
 
-## Project Status
+## 📌 Project Status
 
 Food Ninja is a Flutter application project that demonstrates UI development, state management, navigation, localization, and API service integration.
 
@@ -189,7 +183,7 @@ The project currently combines locally defined product data and UI flows with AP
 
 Some screens, including payment, chat, and order-related flows, are UI implementations and are not presented as fully integrated services.
 
-## Author
+## 👨‍💻 Author
 
 **Mohamed Ibrahim (ElSankary)**
 
