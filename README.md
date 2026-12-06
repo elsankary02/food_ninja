@@ -7,6 +7,11 @@
 
 Browse grocery products and beverages, explore product details, and navigate through a food shopping experience.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/food_ninja-dark.svg">
+  <img alt="FoodNinga App Showcase" src="assets/images/food_ninja-light.svg" width="100%">
+</picture>
+
 ![Flutter](https://img.shields.io/badge/Flutter-Dart%203.9.2-02569B?logo=flutter&logoColor=white)
 ![State](https://img.shields.io/badge/State-Riverpod-7B61FF)
 ![Networking](https://img.shields.io/badge/Networking-Dio-0A7EA4)
@@ -16,20 +21,6 @@ Browse grocery products and beverages, explore product details, and navigate thr
 </div>
 
 ---
-
-## 📱 Screenshots
-
-<p align="center">
-  <img
-    src="assets/images/food-ninja-showcase.png"
-    alt="Food Ninja App Showcase"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <sub>Food Ninja — Deliver your favorite food.</sub>
-</p>
 
 ## ✨ Features
 
